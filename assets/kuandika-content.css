@@ -1,0 +1,85 @@
+/* KUANDIKA CONTENT AND WRITING OVERRIDES */
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#f7fbfd;color:#15212b}body{padding-bottom:9rem}main{width:100%}.book-page{width:min(100%,80rem);margin:0 auto;padding:clamp(1rem,4vw,3rem);background:#fff}.opacity-0{opacity:0}.source-line{margin:.42rem 0;font-size:clamp(1.25rem,1.7vw,1.55rem);line-height:1.55}.source-heading{font-size:clamp(1.45rem,2vw,1.85rem);font-weight:700;color:#087f8c}.chapter-banner{margin:1.5rem auto .75rem;padding:1rem 1.4rem;max-width:48rem;text-align:center;border:3px solid #b9e5ed;border-radius:1.25rem;color:#138ba1;font-size:clamp(1.8rem,4vw,3rem);font-weight:700;line-height:1.2;background:#fff}.lesson-ribbon,.activity-ribbon{display:block;margin:1.3rem 0 .65rem;padding:.35rem 1rem;border:2px solid #1cb3ca;border-radius:.55rem;color:#087f8c;font-weight:700;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.25}.activity-ribbon{width:max-content;max-width:100%;border-radius:1.5rem;background:#effbfd}.handwriting-model{font-size:clamp(2.1rem,5vw,4rem);line-height:1.3;letter-spacing:.06em}.source-figure{margin:1rem auto;max-width:42rem;text-align:center}.source-figure img{display:block;width:auto;max-width:100%;height:auto;margin:auto}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.response-card{margin:1rem 0 1.5rem;padding:1rem;border:2px solid #85d6df;border-radius:1rem;background:#fbfeff}.inclusive-instruction{margin:0 0 .75rem;font-size:1.2rem;font-weight:700}.canvas-wrap{position:relative;width:100%;min-height:13rem;border:2px solid #375a67;border-radius:.45rem;background:#fff;overflow:hidden}.handwriting-response .canvas-wrap{background-color:#fff;background-image:linear-gradient(to bottom,transparent 0,transparent 18%,#222 18%,#222 19%,transparent 19%,transparent 42%,#e15a63 42%,#e15a63 43%,transparent 43%,transparent 66%,#222 66%,#222 67%,transparent 67%,transparent 90%,#222 90%,#222 91%,transparent 91%);background-size:100% 8rem}.drawing-canvas{display:block;width:100%;height:13rem;touch-action:none;background:transparent}.clear-response{min-height:44px;padding:.55rem 1rem;border:0;border-radius:.55rem;background:#cf3343;color:#fff;font-weight:700;cursor:pointer}.printed-page-number{margin:1.5rem auto 0;width:max-content;min-width:2.25rem;padding:.2rem .65rem;border-radius:1rem;background:#14a9c3;color:#fff;font-weight:700}.tts-active-block{outline:3px solid #2563eb;border-radius:.35rem;background:rgba(37,99,235,.05)}span[data-word-index].bg-yellow-300{background:#fde047!important;color:#111!important;border-radius:2px;padding:0!important;margin:0!important}@media(max-width:640px){body{padding-bottom:12rem}.book-page{padding:1rem}.source-line{font-size:1.25rem}.canvas-wrap,.drawing-canvas{min-height:11rem;height:11rem}.source-figure{max-width:100%}}
+
+/* Full Sayansi-compatible reader shell for Kuandika. */
+html,body{min-height:100%}
+body{margin:0;background:#eef8fb;color:#1f2937;padding-bottom:9rem}
+main.w-full{width:100%}
+#content.kuandika-page{width:min(100%,80rem);min-height:36rem;margin:0 auto;background:#fff;box-shadow:0 12px 34px rgba(8,127,140,.12)}
+#content .kuandika-section{position:relative;overflow:hidden;border-radius:1.5rem;background:linear-gradient(180deg,#fff 0%,#fbfeff 100%);padding:clamp(1rem,3vw,2.5rem);border:1px solid #d8f0f4}
+#content .kuandika-section::before{content:"";position:absolute;inset:0 auto 0 0;width:.45rem;background:linear-gradient(#06b6d4,#14b8a6);border-radius:1.5rem 0 0 1.5rem}
+#content .source-line{position:relative;margin:.5rem 0;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.6}
+#content .source-heading{font-weight:700;color:#0e7490}
+#content .chapter-banner{margin:0 auto 1.25rem;padding:1rem 1.5rem;max-width:48rem;text-align:center;border:4px solid #06b6d4;border-radius:0 0 1.75rem 1.75rem;color:#fff;background:#0e7490;box-shadow:0 5px 12px rgba(14,116,144,.22)}
+#content .lesson-ribbon,#content .activity-ribbon{display:block;width:max-content;max-width:100%;margin:1.25rem 0 .75rem;padding:.5rem 1.2rem;border:3px solid #22c55e;border-radius:1.5rem;color:#0e7490;background:#ecfeff;font-weight:700}
+#content .source-figure{margin:1.25rem auto;max-width:46rem;padding:.75rem;border-radius:1.25rem;background:#f0fdfa;box-shadow:0 3px 10px rgba(15,118,110,.12);text-align:center}
+#content .source-figure img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border-radius:.75rem}
+#content .response-card{margin:1rem 0 1.5rem;padding:1.1rem;border:3px solid #67e8f9;border-radius:1.25rem;background:#ecfeff;box-shadow:0 3px 9px rgba(8,145,178,.1)}
+#content .printed-page-number{margin:1.5rem auto 0;width:max-content;min-width:2.4rem;padding:.25rem .7rem;border-radius:9999px;background:#0891b2;color:#fff;font-weight:700;text-align:center}
+#interface-container,#nav-container{position:relative;z-index:50}
+span[data-word-index].bg-yellow-300{background:#fde047!important;color:#111827!important;box-shadow:0 0 0 2px #fde047;border-radius:.18rem;padding:0!important;margin:0!important}
+.tts-active-block{outline:3px solid #2563eb;outline-offset:3px;border-radius:.4rem;background:rgba(37,99,235,.05)}
+@media(max-width:640px){body{padding-bottom:12rem}#content.kuandika-page{padding-left:.75rem!important;padding-right:.75rem!important}#content .kuandika-section{padding:1rem;border-radius:1rem}#content .source-line{font-size:1.1rem}}
+
+/* ADT Writing Standard v1.3: source-faithful, dynamic pages without a paper frame. */
+body{background:#fff!important;color:#1f2937;padding-bottom:10rem}
+#content.kuandika-page{width:min(100%,80rem);max-width:80rem!important;min-height:0;margin-inline:auto;background:#fff;box-shadow:none!important}
+#content .kuandika-section{overflow:visible;border:0!important;border-radius:0!important;background:none!important;padding:0!important}
+#content .kuandika-section::before{display:none!important}
+#content .source-line{font-size:clamp(1.25rem,1.8vw,1.55rem)!important;line-height:1.6}
+#content .source-cover-figure{width:min(100%,54rem);margin:0 auto;background:#fff}
+#content .source-cover-figure img{display:block;width:100%;height:auto;margin:0 auto}
+#content .source-art-page{max-width:54rem!important;margin:0 auto!important}
+#content:has(.source-art-page){padding:0!important;max-width:54rem!important}
+#content .book-toc-unit-link{display:block;color:inherit;text-decoration:none;border-radius:.5rem;padding:.25rem .5rem}
+#content .book-toc-unit-link:hover,#content .book-toc-unit-link:focus-visible{background:#ecfeff;outline:3px solid #0891b2;outline-offset:2px}
+#content .handwriting-response .canvas-wrap{--writing-row-count:1;min-height:calc(8rem * var(--writing-row-count));background-color:#fff;background-image:linear-gradient(to bottom,#202020 0,#202020 1px,transparent 1px,transparent 33%,#202020 33%,#202020 calc(33% + 1px),transparent calc(33% + 1px),transparent 66%,#202020 66%,#202020 calc(66% + 1px),transparent calc(66% + 1px),transparent calc(100% - 1px),#202020 calc(100% - 1px),#202020 100%);background-size:100% 8rem;background-repeat:repeat-y}
+#content .drawing-response .canvas-wrap{min-height:15rem;background:#fff!important}
+#content .drawing-canvas{height:100%;min-height:inherit}
+#content
+#content .response-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.8rem}
+#content .submit-response,#content .page-submit-button{min-height:44px;border:0;border-radius:.65rem;background:#087f8c;color:#fff;padding:.65rem 1rem;font-weight:700;cursor:pointer}
+#content .response-feedback,#content .page-submit-feedback{min-height:1.5rem;margin:.5rem 0 0;font-size:1.05rem;font-weight:700}
+#content .response-missing{border-color:#b91c1c!important;box-shadow:0 0 0 3px rgba(185,28,28,.16)}
+#content .page-submit-action{clear:both;margin:2rem 0 1rem;padding:1rem;border-top:3px solid #67e8f9;text-align:center}
+#content .page-submit-button{background:#166534}
+#nav-container,#nav-container *,#interface-container,#interface-container *{font-family:"Atkinson Hyperlegible",Arial,sans-serif!important}
+@media(max-width:640px){body{padding-bottom:13rem}#content.kuandika-page{padding:1rem!important}#content:has(.source-art-page){padding:0!important}#content .source-line{font-size:1.25rem!important}#content .response-actions{align-items:stretch}#content .response-actions button{flex:1 1 9rem}.canvas-wrap,.drawing-canvas{min-width:0;max-width:100%}}
+#content .trace-canvas-wrap{position:relative;width:100%;min-height:9rem;margin:.5rem 0 1rem;overflow:hidden;border:2px solid #375a67;border-radius:.45rem;background:#fff}
+#content .trace-canvas-wrap .source-figure{margin:0!important;padding:0!important;max-width:none!important;background:#fff!important;box-shadow:none!important}
+#content .trace-canvas-wrap .source-figure img{width:100%;max-height:18rem;object-fit:contain;border-radius:0!important}
+#content .trace-canvas-wrap .trace-canvas{position:absolute;inset:0;width:100%;height:100%;min-height:100%;background:transparent;touch-action:none}
+/* SAMPLE-WRITING-DESIGN-V1.4 */
+:root{--sample-green:#10a957;--sample-green-dark:#08783f;--sample-green-soft:#edf9f2;--sample-orange:#f59a23;--sample-red:#d92f42;--sample-ink:#182832}
+html,body{background:#eef8f3!important;color:var(--sample-ink)!important}
+#content.kuandika-page{max-width:80rem!important;padding:clamp(1rem,4vw,3rem)!important;background:#fff!important}
+.kuandika-section{max-width:72rem!important}
+.chapter-banner{display:block!important;max-width:none!important;margin:0 0 2rem!important;padding:1.4rem 2rem!important;border:0!important;border-radius:1.25rem!important;background:linear-gradient(135deg,var(--sample-green),#07954d)!important;color:#fff!important;text-align:center!important;box-shadow:0 .5rem 1.3rem rgba(8,120,63,.18)!important;font-family:"Maandishi","Sassoon Primary",sans-serif!important;font-size:clamp(2rem,4vw,3.6rem)!important}
+.lesson-ribbon{display:inline-flex!important;align-items:center!important;width:auto!important;margin:1.35rem 0 .55rem!important;padding:.48rem 1.1rem!important;border:0!important;border-radius:.75rem!important;background:var(--sample-orange)!important;color:#fff!important;box-shadow:none!important;font-size:clamp(1.2rem,2vw,1.55rem)!important}
+.activity-ribbon{display:inline-flex!important;width:auto!important;margin:1.45rem 0 .65rem!important;padding:.48rem 1.15rem!important;border:2px solid var(--sample-green)!important;border-radius:1.25rem!important;background:#fff!important;color:var(--sample-green-dark)!important}
+.lesson-title{margin:.35rem 0 1rem!important;color:var(--sample-red)!important;font-family:"Maandishi","Sassoon Primary",sans-serif!important;font-size:clamp(1.8rem,3vw,2.7rem)!important;font-weight:700!important}
+.source-figure.model-figure{margin:1rem auto 1.2rem!important;padding:.8rem!important;border:1.5px solid #b8dfc9!important;border-radius:1rem!important;background:#fff!important;box-shadow:0 .35rem .9rem rgba(8,120,63,.08)!important}
+.activity-prompt{margin:1.25rem 0 .65rem!important;color:#23313a!important;font-size:clamp(1.22rem,1.8vw,1.55rem)!important;font-weight:700!important;font-style:italic!important}
+.response-card.sample-response{position:relative!important;margin:.55rem 0 1.6rem!important;padding:1rem!important;border:1.5px solid #b8dfc9!important;border-radius:1rem!important;background:#fff!important;box-shadow:0 .4rem 1rem rgba(8,120,63,.09)!important}
+.response-card.sample-response .inclusive-instruction{margin:0 0 .65rem!important;color:#17252e!important;font-size:1.2rem!important;font-style:normal!important}
+.sample-letter-model,.canvas-wrap,.trace-canvas-wrap{position:relative!important;width:100%!important;border:2px solid var(--sample-green-dark)!important;border-radius:.65rem!important;background-color:#fff!important;background-image:linear-gradient(to bottom,#263238 0,#263238 1.5px,transparent 1.5px,transparent 41%,#dc4554 41%,#dc4554 42%,transparent 42%,transparent 64%,#dc4554 64%,#dc4554 65%,transparent 65%,transparent calc(100% - 1.5px),#263238 calc(100% - 1.5px),#263238 100%)!important;background-size:100% 100%!important;overflow:hidden!important}
+.sample-letter-model{display:flex!important;align-items:center!important;justify-content:space-around!important;min-height:8.5rem!important;margin:.6rem 0 .45rem!important;padding:.2rem 1rem!important}
+.sample-letter-model span{position:relative;top:-.05em;color:#2d3438;font-family:"Maandishi","Sassoon Primary",sans-serif;font-size:clamp(3.2rem,7vw,5.6rem);font-weight:400;line-height:1}
+.sample-model-caption{margin:.75rem 0 .2rem!important;color:var(--sample-green-dark)!important;font-size:1.05rem!important;font-weight:700!important}
+.canvas-wrap,.trace-canvas-wrap{min-height:12rem!important;margin:.35rem 0 .8rem!important}
+.drawing-response .canvas-wrap{background:#fff!important;min-height:18rem!important}
+.drawing-response .drawing-canvas{min-height:18rem!important;height:18rem!important}
+.drawing-canvas{position:relative!important;z-index:2!important;display:block!important;width:100%!important;min-height:12rem!important;height:12rem!important;background:transparent!important;touch-action:none!important;cursor:crosshair!important}
+.handwriting-response .canvas-wrap{min-height:calc(var(--writing-row-count,1) * 8.5rem)!important;background-size:100% 8.5rem!important;background-repeat:repeat-y!important}.handwriting-response .drawing-canvas{min-height:calc(var(--writing-row-count,1) * 8.5rem)!important;height:calc(var(--writing-row-count,1) * 8.5rem)!important}
+.trace-canvas-wrap{display:grid!important;place-items:stretch!important}
+.trace-canvas-wrap>.trace-letter-model,.trace-canvas-wrap>.source-model-crop,.trace-canvas-wrap>.drawing-canvas{grid-area:1/1!important}
+.trace-letter-model{z-index:1!important;display:flex!important;align-items:center!important;justify-content:space-around!important;padding:.2rem 1rem!important;pointer-events:none!important}
+.trace-letter-model span{position:relative;top:-.04em;color:transparent;font-family:"Maandishi","Sassoon Primary",sans-serif;font-size:clamp(3.2rem,7vw,5.5rem);font-weight:400;line-height:1;-webkit-text-stroke:1.25px #a8adb0;opacity:.9}
+.trace-canvas-wrap>.source-model-crop{z-index:1!important;display:flex!important;align-items:center!important;width:100%!important;max-width:none!important;height:100%!important;margin:0!important;padding:0!important;border:0!important;background:#fff!important;pointer-events:none!important}.trace-canvas-wrap>.source-model-crop img{width:100%!important;height:100%!important;object-fit:contain!important}
+.response-actions{display:flex!important;flex-wrap:wrap!important;gap:.65rem!important;margin-top:.45rem!important}
+.clear-response,.submit-response,.page-submit-button{min-height:44px!important;padding:.65rem 1.15rem!important;border:0!important;border-radius:.7rem!important;color:#fff!important;font-weight:800!important;cursor:pointer!important}
+.clear-response{background:#d9364a!important}.submit-response{background:var(--sample-green-dark)!important}
+.page-submit-action{display:flex!important;flex-direction:column!important;align-items:center!important;margin:2rem auto 1rem!important}.page-submit-button{background:#252525!important;border:5px solid #545454!important;box-shadow:0 .3rem .65rem rgba(0,0,0,.2)!important}.page-submit-feedback{font-weight:700!important}
+.response-card.response-missing{border-color:#d9364a!important;box-shadow:0 0 0 2px rgba(217,54,74,.14)!important}
+.printed-page-number{background:transparent!important;color:var(--sample-green-dark)!important;font-weight:800!important}
+@media(max-width:640px){#content.kuandika-page{padding:1rem!important}.chapter-banner{padding:1rem!important}.response-card.sample-response{padding:.75rem!important}.sample-letter-model,.trace-canvas-wrap{min-height:10rem!important}.trace-response .drawing-canvas{min-height:10rem!important;height:10rem!important}.sample-letter-model span,.trace-letter-model span{font-size:3.25rem}}

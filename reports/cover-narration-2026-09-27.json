@@ -1,0 +1,942 @@
+{
+  "pg001_s001_n0001": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Kuandika",
+    "spoken_text": "Kuandika",
+    "words": [
+      {
+        "word": "Kuandika",
+        "start": 0.1684,
+        "end": 0.721
+      }
+    ],
+    "bytes": 11232
+  },
+  "pg001_s001_n0002": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Kitabu cha Mwanafunzi",
+    "spoken_text": "Kitabu cha Mwanafunzi",
+    "words": [
+      {
+        "word": "Kitabu",
+        "start": 0.1684,
+        "end": 0.5237
+      },
+      {
+        "word": "cha",
+        "start": 0.629,
+        "end": 0.7737
+      },
+      {
+        "word": "Mwanafunzi",
+        "start": 0.8,
+        "end": 1.6026
+      }
+    ],
+    "bytes": 15264
+  },
+  "pg001_s001_n0003": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Kundirika la Kwanza Mwaka wa Kwanza",
+    "spoken_text": "Kundirika la Kwanza Mwaka wa Kwanza",
+    "words": [
+      {
+        "word": "Kundirika",
+        "start": 0.1684,
+        "end": 0.5895
+      },
+      {
+        "word": "la",
+        "start": 0.6816,
+        "end": 0.8132
+      },
+      {
+        "word": "Kwanza",
+        "start": 0.8526,
+        "end": 1.221
+      },
+      {
+        "word": "Mwaka",
+        "start": 1.2474,
+        "end": 1.5632
+      },
+      {
+        "word": "wa",
+        "start": 1.5895,
+        "end": 1.6816
+      },
+      {
+        "word": "Kwanza",
+        "start": 1.7079,
+        "end": 2.1947
+      }
+    ],
+    "bytes": 18720
+  },
+  "pg001_s001_n0004": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Taasisi ya Elimu Tanzania",
+    "spoken_text": "Taasisi ya Elimu Tanzania",
+    "words": [
+      {
+        "word": "Taasisi",
+        "start": 0.1816,
+        "end": 0.629
+      },
+      {
+        "word": "ya",
+        "start": 0.7342,
+        "end": 0.8263
+      },
+      {
+        "word": "Elimu",
+        "start": 0.8526,
+        "end": 1.221
+      },
+      {
+        "word": "Tanzania",
+        "start": 1.2605,
+        "end": 2.0237
+      }
+    ],
+    "bytes": 17712
+  },
+  "pg001_s001_n0005": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Mali ya Serikali ya Jamhuri ya Muungano wa Tanzania, Hakiuzwi.",
+    "spoken_text": "Mali ya Serikali ya Jamhuri ya Muungano wa Tanzania, Hakiuzwi.",
+    "words": [
+      {
+        "word": "Mali",
+        "start": 0.1948,
+        "end": 0.3395
+      },
+      {
+        "word": "ya",
+        "start": 0.4579,
+        "end": 0.5237
+      },
+      {
+        "word": "Serikali",
+        "start": 0.55,
+        "end": 1.1421
+      },
+      {
+        "word": "ya",
+        "start": 1.1684,
+        "end": 1.2342
+      },
+      {
+        "word": "Jamhuri",
+        "start": 1.2605,
+        "end": 1.7474
+      },
+      {
+        "word": "ya",
+        "start": 1.7737,
+        "end": 1.8395
+      },
+      {
+        "word": "Muungano",
+        "start": 1.8658,
+        "end": 2.3395
+      },
+      {
+        "word": "wa",
+        "start": 2.3658,
+        "end": 2.4447
+      },
+      {
+        "word": "Tanzania",
+        "start": 2.471,
+        "end": 3.1421
+      },
+      {
+        "word": "Hakiuzwi",
+        "start": 3.2342,
+        "end": 3.9579
+      }
+    ],
+    "bytes": 29232
+  },
+  "pg001_im001_audio_description": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Jalada la mbele la kitabu cha Kuandika. Lina rangi ya zambarau na picha ya wanafunzi wawili waliokaa kwenye dawati. Wanafunzi wamevaa mashati meupe na wanaandika kwenye madaftari. Mmoja ameshika rula. Chini kuna nembo ya Taasisi ya Elimu Tanzania.",
+    "spoken_text": "Jalada la mbele la kitabu cha Kuandika. Lina rangi ya zambarau na picha ya wanafunzi wawili waliokaa kwenye dawati. Wanafunzi wamevaa mashati meupe na wanaandika kwenye madaftari. Mmoja ameshika rula. Chini kuna nembo ya Taasisi ya Elimu Tanzania.",
+    "words": [
+      {
+        "word": "Jalada",
+        "start": 0.1684,
+        "end": 0.5763
+      },
+      {
+        "word": "la",
+        "start": 0.6684,
+        "end": 0.7868
+      },
+      {
+        "word": "mbele",
+        "start": 0.8132,
+        "end": 1.1158
+      },
+      {
+        "word": "la",
+        "start": 1.1421,
+        "end": 1.2605
+      },
+      {
+        "word": "kitabu",
+        "start": 1.2868,
+        "end": 1.7342
+      },
+      {
+        "word": "cha",
+        "start": 1.7737,
+        "end": 1.9447
+      },
+      {
+        "word": "Kuandika",
+        "start": 1.971,
+        "end": 2.5895
+      },
+      {
+        "word": "Lina",
+        "start": 3.5921,
+        "end": 3.7632
+      },
+      {
+        "word": "rangi",
+        "start": 3.8684,
+        "end": 4.2105
+      },
+      {
+        "word": "ya",
+        "start": 4.2368,
+        "end": 4.3026
+      },
+      {
+        "word": "zambarau",
+        "start": 4.329,
+        "end": 4.9342
+      },
+      {
+        "word": "na",
+        "start": 4.9605,
+        "end": 5.079
+      },
+      {
+        "word": "picha",
+        "start": 5.1184,
+        "end": 5.421
+      },
+      {
+        "word": "ya",
+        "start": 5.4474,
+        "end": 5.5263
+      },
+      {
+        "word": "wanafunzi",
+        "start": 5.5526,
+        "end": 6.1579
+      },
+      {
+        "word": "wawili",
+        "start": 6.1842,
+        "end": 6.5526
+      },
+      {
+        "word": "waliokaa",
+        "start": 6.579,
+        "end": 7.1184
+      },
+      {
+        "word": "kwenye",
+        "start": 7.1448,
+        "end": 7.4079
+      },
+      {
+        "word": "dawati",
+        "start": 7.4342,
+        "end": 8.0
+      },
+      {
+        "word": "Wanafunzi",
+        "start": 8.9737,
+        "end": 9.4737
+      },
+      {
+        "word": "wamevaa",
+        "start": 9.579,
+        "end": 10.0263
+      },
+      {
+        "word": "mashati",
+        "start": 10.0526,
+        "end": 10.5263
+      },
+      {
+        "word": "meupe",
+        "start": 10.5658,
+        "end": 10.9737
+      },
+      {
+        "word": "na",
+        "start": 11.0,
+        "end": 11.0921
+      },
+      {
+        "word": "wanaandika",
+        "start": 11.1184,
+        "end": 11.7105
+      },
+      {
+        "word": "kwenye",
+        "start": 11.75,
+        "end": 11.9868
+      },
+      {
+        "word": "madaftari",
+        "start": 12.0132,
+        "end": 12.8553
+      },
+      {
+        "word": "Mmoja",
+        "start": 13.8421,
+        "end": 14.1579
+      },
+      {
+        "word": "ameshika",
+        "start": 14.2763,
+        "end": 14.8816
+      },
+      {
+        "word": "rula",
+        "start": 14.9079,
+        "end": 15.3026
+      },
+      {
+        "word": "Chini",
+        "start": 16.3158,
+        "end": 16.5658
+      },
+      {
+        "word": "kuna",
+        "start": 16.671,
+        "end": 16.9342
+      },
+      {
+        "word": "nembo",
+        "start": 16.9605,
+        "end": 17.2763
+      },
+      {
+        "word": "ya",
+        "start": 17.3026,
+        "end": 17.4079
+      },
+      {
+        "word": "Taasisi",
+        "start": 17.4342,
+        "end": 18.0132
+      },
+      {
+        "word": "ya",
+        "start": 18.0395,
+        "end": 18.1184
+      },
+      {
+        "word": "Elimu",
+        "start": 18.1447,
+        "end": 18.4869
+      },
+      {
+        "word": "Tanzania",
+        "start": 18.5263,
+        "end": 19.2763
+      }
+    ],
+    "bytes": 121248
+  },
+  "pg107_s001_n0001": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Taasisi ya Elimu Tanzania",
+    "spoken_text": "Taasisi ya Elimu Tanzania",
+    "words": [
+      {
+        "word": "Taasisi",
+        "start": 0.1816,
+        "end": 0.629
+      },
+      {
+        "word": "ya",
+        "start": 0.7342,
+        "end": 0.8263
+      },
+      {
+        "word": "Elimu",
+        "start": 0.8526,
+        "end": 1.221
+      },
+      {
+        "word": "Tanzania",
+        "start": 1.2605,
+        "end": 2.0237
+      }
+    ],
+    "bytes": 17712
+  },
+  "pg107_s001_n0002": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Vitabu vingine vya Kundirika la Kwanza Mwaka wa Kwanza",
+    "spoken_text": "Vitabu vingine vya Kundirika la Kwanza Mwaka wa Kwanza",
+    "words": [
+      {
+        "word": "Vitabu",
+        "start": 0.1684,
+        "end": 0.5237
+      },
+      {
+        "word": "vingine",
+        "start": 0.6158,
+        "end": 1.0368
+      },
+      {
+        "word": "vya",
+        "start": 1.0632,
+        "end": 1.221
+      },
+      {
+        "word": "Kundirika",
+        "start": 1.2474,
+        "end": 1.8132
+      },
+      {
+        "word": "la",
+        "start": 1.8395,
+        "end": 1.9579
+      },
+      {
+        "word": "Kwanza",
+        "start": 1.9974,
+        "end": 2.3526
+      },
+      {
+        "word": "Mwaka",
+        "start": 2.379,
+        "end": 2.6947
+      },
+      {
+        "word": "wa",
+        "start": 2.721,
+        "end": 2.8132
+      },
+      {
+        "word": "Kwanza",
+        "start": 2.8395,
+        "end": 3.3263
+      }
+    ],
+    "bytes": 25488
+  },
+  "pg107_s001_n0003": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Kusoma. Kiongozi cha Mwalimu.",
+    "spoken_text": "Kusoma. Kiongozi cha Mwalimu.",
+    "words": [
+      {
+        "word": "Kusoma",
+        "start": 0.1684,
+        "end": 0.7342
+      },
+      {
+        "word": "Kiongozi",
+        "start": 1.8026,
+        "end": 2.25
+      },
+      {
+        "word": "cha",
+        "start": 2.3684,
+        "end": 2.5263
+      },
+      {
+        "word": "Mwalimu",
+        "start": 2.5526,
+        "end": 3.1579
+      }
+    ],
+    "bytes": 24480
+  },
+  "pg107_s001_n0004": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Kuhesabu. Kitabu cha Mwanafunzi.",
+    "spoken_text": "Kuhesabu. Kitabu cha Mwanafunzi.",
+    "words": [
+      {
+        "word": "Kuhesabu",
+        "start": 0.1684,
+        "end": 0.8132
+      },
+      {
+        "word": "Kitabu",
+        "start": 1.829,
+        "end": 2.1842
+      },
+      {
+        "word": "cha",
+        "start": 2.2895,
+        "end": 2.4342
+      },
+      {
+        "word": "Mwanafunzi",
+        "start": 2.4605,
+        "end": 3.2632
+      }
+    ],
+    "bytes": 25200
+  },
+  "pg107_s001_n0005": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Afya na Mazingira. Kitabu cha Mwanafunzi.",
+    "spoken_text": "Afya na Mazingira. Kitabu cha Mwanafunzi.",
+    "words": [
+      {
+        "word": "Afya",
+        "start": 0.1948,
+        "end": 0.4316
+      },
+      {
+        "word": "na",
+        "start": 0.55,
+        "end": 0.629
+      },
+      {
+        "word": "Mazingira",
+        "start": 0.6552,
+        "end": 1.4053
+      },
+      {
+        "word": "Kitabu",
+        "start": 2.4079,
+        "end": 2.7631
+      },
+      {
+        "word": "cha",
+        "start": 2.8684,
+        "end": 3.0132
+      },
+      {
+        "word": "Mwanafunzi",
+        "start": 3.0395,
+        "end": 3.8421
+      }
+    ],
+    "bytes": 28656
+  },
+  "pg107_s001_n0006": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Michezo na Sanaa. Kitabu cha Mwanafunzi.",
+    "spoken_text": "Michezo na Sanaa. Kitabu cha Mwanafunzi.",
+    "words": [
+      {
+        "word": "Michezo",
+        "start": 0.1948,
+        "end": 0.6158
+      },
+      {
+        "word": "na",
+        "start": 0.7342,
+        "end": 0.8263
+      },
+      {
+        "word": "Sanaa",
+        "start": 0.8526,
+        "end": 1.4447
+      },
+      {
+        "word": "Kitabu",
+        "start": 2.4342,
+        "end": 2.7895
+      },
+      {
+        "word": "cha",
+        "start": 2.8948,
+        "end": 3.0395
+      },
+      {
+        "word": "Mwanafunzi",
+        "start": 3.0658,
+        "end": 3.8684
+      }
+    ],
+    "bytes": 28800
+  },
+  "pg107_s001_n0007": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "ISBN: 978-9987-09-448-6",
+    "spoken_text": "Namba ya kitabu: tisa, saba, nane; tisa, tisa, nane, saba; sifuri, tisa; nne, nne, nane; sita.",
+    "words": [
+      {
+        "word": "Namba",
+        "start": 0.1948,
+        "end": 0.379
+      },
+      {
+        "word": "ya",
+        "start": 0.4974,
+        "end": 0.6026
+      },
+      {
+        "word": "kitabu",
+        "start": 0.6421,
+        "end": 1.1685
+      },
+      {
+        "word": "tisa",
+        "start": 1.4184,
+        "end": 1.8263
+      },
+      {
+        "word": "saba",
+        "start": 1.9184,
+        "end": 2.4184
+      },
+      {
+        "word": "nane",
+        "start": 2.55,
+        "end": 2.9316
+      },
+      {
+        "word": "tisa",
+        "start": 3.1684,
+        "end": 3.5763
+      },
+      {
+        "word": "tisa",
+        "start": 3.7342,
+        "end": 4.1421
+      },
+      {
+        "word": "nane",
+        "start": 4.3,
+        "end": 4.6816
+      },
+      {
+        "word": "saba",
+        "start": 4.7737,
+        "end": 5.2605
+      },
+      {
+        "word": "sifuri",
+        "start": 5.4184,
+        "end": 6.0105
+      },
+      {
+        "word": "tisa",
+        "start": 6.1684,
+        "end": 6.6026
+      },
+      {
+        "word": "nne",
+        "start": 6.879,
+        "end": 7.2211
+      },
+      {
+        "word": "nne",
+        "start": 7.3658,
+        "end": 7.6947
+      },
+      {
+        "word": "nane",
+        "start": 7.8263,
+        "end": 8.2211
+      },
+      {
+        "word": "sita",
+        "start": 8.3526,
+        "end": 8.8526
+      }
+    ],
+    "bytes": 58608
+  },
+  "pg107_s001_n0008": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Mali ya Serikali ya Jamhuri ya Muungano wa Tanzania, Hakiuzwi.",
+    "spoken_text": "Mali ya Serikali ya Jamhuri ya Muungano wa Tanzania, Hakiuzwi.",
+    "words": [
+      {
+        "word": "Mali",
+        "start": 0.1948,
+        "end": 0.3395
+      },
+      {
+        "word": "ya",
+        "start": 0.4579,
+        "end": 0.5237
+      },
+      {
+        "word": "Serikali",
+        "start": 0.55,
+        "end": 1.1421
+      },
+      {
+        "word": "ya",
+        "start": 1.1684,
+        "end": 1.2342
+      },
+      {
+        "word": "Jamhuri",
+        "start": 1.2605,
+        "end": 1.7474
+      },
+      {
+        "word": "ya",
+        "start": 1.7737,
+        "end": 1.8395
+      },
+      {
+        "word": "Muungano",
+        "start": 1.8658,
+        "end": 2.3395
+      },
+      {
+        "word": "wa",
+        "start": 2.3658,
+        "end": 2.4447
+      },
+      {
+        "word": "Tanzania",
+        "start": 2.471,
+        "end": 3.1421
+      },
+      {
+        "word": "Hakiuzwi",
+        "start": 3.2342,
+        "end": 3.9579
+      }
+    ],
+    "bytes": 29232
+  },
+  "pg107_im001_audio_description": {
+    "voice": "sw-TZ-RehemaNeural",
+    "text": "Jalada la nyuma lina rangi ya zambarau. Juu kuna jina na nembo ya Taasisi ya Elimu Tanzania. Katikati kuna picha za majalada ya vitabu vinne: Kusoma, Kuhesabu, Afya na Mazingira, na Michezo na Sanaa. Chini kuna msimbo wa pau na namba ya kitabu.",
+    "spoken_text": "Jalada la nyuma lina rangi ya zambarau. Juu kuna jina na nembo ya Taasisi ya Elimu Tanzania. Katikati kuna picha za majalada ya vitabu vinne: Kusoma, Kuhesabu, Afya na Mazingira, na Michezo na Sanaa. Chini kuna msimbo wa pau na namba ya kitabu.",
+    "words": [
+      {
+        "word": "Jalada",
+        "start": 0.1684,
+        "end": 0.5763
+      },
+      {
+        "word": "la",
+        "start": 0.6684,
+        "end": 0.7868
+      },
+      {
+        "word": "nyuma",
+        "start": 0.8132,
+        "end": 1.129
+      },
+      {
+        "word": "lina",
+        "start": 1.1553,
+        "end": 1.4316
+      },
+      {
+        "word": "rangi",
+        "start": 1.4579,
+        "end": 1.7868
+      },
+      {
+        "word": "ya",
+        "start": 1.8132,
+        "end": 1.8921
+      },
+      {
+        "word": "zambarau",
+        "start": 1.9184,
+        "end": 2.6552
+      },
+      {
+        "word": "Juu",
+        "start": 3.6184,
+        "end": 3.829
+      },
+      {
+        "word": "kuna",
+        "start": 3.921,
+        "end": 4.1579
+      },
+      {
+        "word": "jina",
+        "start": 4.1842,
+        "end": 4.4737
+      },
+      {
+        "word": "na",
+        "start": 4.5,
+        "end": 4.5921
+      },
+      {
+        "word": "nembo",
+        "start": 4.6184,
+        "end": 4.9342
+      },
+      {
+        "word": "ya",
+        "start": 4.9605,
+        "end": 5.0395
+      },
+      {
+        "word": "Taasisi",
+        "start": 5.0658,
+        "end": 5.6447
+      },
+      {
+        "word": "ya",
+        "start": 5.671,
+        "end": 5.75
+      },
+      {
+        "word": "Elimu",
+        "start": 5.7763,
+        "end": 6.0921
+      },
+      {
+        "word": "Tanzania",
+        "start": 6.1316,
+        "end": 6.8684
+      },
+      {
+        "word": "Katikati",
+        "start": 7.8552,
+        "end": 8.3026
+      },
+      {
+        "word": "kuna",
+        "start": 8.3948,
+        "end": 8.6579
+      },
+      {
+        "word": "picha",
+        "start": 8.6974,
+        "end": 9.0
+      },
+      {
+        "word": "za",
+        "start": 9.0263,
+        "end": 9.1447
+      },
+      {
+        "word": "majalada",
+        "start": 9.171,
+        "end": 9.7105
+      },
+      {
+        "word": "ya",
+        "start": 9.7368,
+        "end": 9.8158
+      },
+      {
+        "word": "vitabu",
+        "start": 9.8421,
+        "end": 10.3027
+      },
+      {
+        "word": "vinne",
+        "start": 10.329,
+        "end": 10.6579
+      },
+      {
+        "word": "Kusoma",
+        "start": 10.8158,
+        "end": 11.3684
+      },
+      {
+        "word": "Kuhesabu",
+        "start": 11.4868,
+        "end": 12.1842
+      },
+      {
+        "word": "Afya",
+        "start": 12.2895,
+        "end": 12.671
+      },
+      {
+        "word": "na",
+        "start": 12.6974,
+        "end": 12.7763
+      },
+      {
+        "word": "Mazingira",
+        "start": 12.8026,
+        "end": 13.4868
+      },
+      {
+        "word": "na",
+        "start": 13.5921,
+        "end": 13.6843
+      },
+      {
+        "word": "Michezo",
+        "start": 13.7105,
+        "end": 14.2105
+      },
+      {
+        "word": "na",
+        "start": 14.2368,
+        "end": 14.329
+      },
+      {
+        "word": "Sanaa",
+        "start": 14.3552,
+        "end": 14.8684
+      },
+      {
+        "word": "Chini",
+        "start": 15.8421,
+        "end": 16.079
+      },
+      {
+        "word": "kuna",
+        "start": 16.1974,
+        "end": 16.4605
+      },
+      {
+        "word": "msimbo",
+        "start": 16.4868,
+        "end": 16.8947
+      },
+      {
+        "word": "wa",
+        "start": 16.921,
+        "end": 17.0263
+      },
+      {
+        "word": "pau",
+        "start": 17.0526,
+        "end": 17.329
+      },
+      {
+        "word": "na",
+        "start": 17.3553,
+        "end": 17.4605
+      },
+      {
+        "word": "namba",
+        "start": 17.4868,
+        "end": 17.7895
+      },
+      {
+        "word": "ya",
+        "start": 17.8158,
+        "end": 17.921
+      },
+      {
+        "word": "kitabu",
+        "start": 17.9474,
+        "end": 18.5921
+      }
+    ],
+    "bytes": 117072
+  }
+}

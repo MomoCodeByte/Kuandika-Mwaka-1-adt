@@ -230,40 +230,40 @@ body {
    below every floating tab so the first instruction cannot collide with it.
    These selectors intentionally outrank the general response-card padding,
    including its tablet and phone variants. */
-#content .response-card.page41-exercise-panel {
+#content .response-card.page42-exercise-panel {
   padding: 3rem .8rem .7rem !important;
 }
 
-#content .response-card.page45-exercise-panel {
+#content .response-card.page46-exercise-panel {
   padding: 3rem .8rem .8rem !important;
 }
 
-#content .response-card.page47-exercise-panel {
+#content .response-card.page48-exercise-panel {
   padding: 3.2rem .8rem .8rem !important;
 }
 
-#content .response-card.page50-exercise-panel {
+#content .response-card.page51-exercise-panel {
   padding: 3.3rem 1rem 1.1rem !important;
 }
 
-#content .response-card.page56-exercise-panel {
+#content .response-card.page57-exercise-panel {
   padding: 3rem .8rem .8rem !important;
 }
 
-#content .response-card.page62-exercise-panel {
+#content .response-card.page63-exercise-panel {
   padding: 4.6rem .8rem .8rem !important;
 }
 
-#content .response-card.page69-exercise-panel {
+#content .response-card.page70-exercise-panel {
   padding: 3rem .8rem .8rem !important;
 }
 
-#content .response-card.page77-name-exercise-card,
-#content .response-card.page79-table-panel {
+#content .response-card.page78-name-exercise-card,
+#content .response-card.page80-table-panel {
   padding: 3rem 1rem 1rem !important;
 }
 
-#content .page95-pdf-layout .response-card > .activity-label {
+#content .page96-pdf-layout .response-card > .activity-label {
   margin-bottom: .75rem !important;
 }
 

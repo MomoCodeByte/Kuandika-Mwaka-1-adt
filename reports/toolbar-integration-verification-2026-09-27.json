@@ -1,0 +1,17 @@
+{
+  "reader_pages": 131,
+  "page_and_media_mappings_unchanged": true,
+  "reference_runtime_and_css_match": true,
+  "reference_book_unchanged": true,
+  "original_lesson_styles_and_enhancements_preserved": true,
+  "offline_entries_checked": 156,
+  "missing_reference_translation_keys": 0,
+  "runtime_asset_links_and_manifest": "passed",
+  "browser_checks": {
+    "320x568": "Compact dock and two-row audio bar fit; speed and volume popovers fit; back-cover video loaded",
+    "375x812": "Contents search/navigation, tools drawer, settings drawer, drag-to-close and narration passed",
+    "667x375": "Landscape settings drawer fits; content scrolls to lower controls",
+    "768x1024": "All desktop dock controls inside viewport",
+    "1280x800": "Desktop dock and settings fit; page 65 images and writing canvases load; page_65.mp4 ready"
+  }
+}

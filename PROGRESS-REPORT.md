@@ -1,5 +1,19 @@
 # Ripoti ya marekebisho — Kuandika Mwaka wa Kwanza
 
+## Maandalizi ya kuchapisha — 27 Septemba 2026
+
+Ukaguzi wa mwisho umepita: kurasa 107, hati 129 za kisomaji, viungo 1,811 vya sauti na video 107. Faili 1,234 zisizotumika au za muda zimeondolewa. Media 2,397 zilizohifadhiwa hazijabadilika; faili moja tupu la mwongozo wa matamshi limejazwa kwa sauti ya Rehema. Uchapishaji unatumia GitHub Pages kupitia `main`, bila kutengeneza ZIP au kifurushi cha SCORM. Tazama [ripoti ya toleo](reports/release-2026-09-27.md).
+
+## Menyu inayobadilika kulingana na skrini — 27 Septemba 2026
+
+Toolbar imetumia utekelezaji wa kitabu cha Writing Standard 1. Simu zina menyu ya chini yenye orodha ya yaliyomo, urambazaji wa kurasa na menyu ya ufikivu; paneli zinafunguka kutoka chini na zinaweza kufungwa kwa kuburuta. Vidhibiti vya sauti vinatoshea pia kwenye skrini nyembamba. Mitindo ya masomo, kurasa, sauti na video zilizopo zimehifadhiwa. Tazama [ripoti ya toolbar](reports/toolbar-integration-2026-09-27.md).
+
+## Majalada — 27 Septemba 2026
+
+Majalada yameongezwa katika ukurasa 1 na 107, pamoja na sauti ya Rehema na video za lugha ya ishara. Kurasa za awali 1–105 sasa ni 2–106. Majina ya kurasa, picha, sauti na video pamoja na viungo vyake yamebadilishwa. Namba za kurasa zilizochapishwa kwenye kitabu na nafasi za kurasa kwenye PDF ya ndani zimehifadhiwa. Tazama [ripoti ya majalada](reports/cover-integration-2026-09-27.md).
+
+Ripoti za Agosti zilizo hapa chini, kwenye `reports/` na hati za muda za `tmp/` hutumia namba za awali.
+
 Tarehe ya ukaguzi: 27 Agosti 2026
 
 Prompt ya matamshi ya konsonanti imehifadhiwa kwenye [REHEMA-KONSONANTI-PROMPT.md](REHEMA-KONSONANTI-PROMPT.md), ikiwa na orodha ya herufi, mapumziko na kanuni za `ch`, `ngw`, `ndu` na `mb`.

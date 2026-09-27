@@ -34,11 +34,18 @@ def main() -> None:
     reader = PdfReader(args.pdf)
     records = []
 
-    for page_number in range(41, 106):
+    pages = json.loads((root / "content/pages.json").read_text(encoding="utf-8"))
+    # Interior PDF positions are unchanged when digital cover pages are added.
+    interior_pages = [
+        page for page in pages
+        if not page.get("sourcePdfPart") and 41 <= page.get("sourcePdfPage", 0) <= 105
+    ]
+    for page in interior_pages:
+        page_number = page["page_number"]
         code = f"{page_number:03d}"
         files = sorted(root.glob(f"pg{code}_sec*.html"))
         source = "\n".join(file.read_text(encoding="utf-8") for file in files)
-        pdf_text = reader.pages[page_number - 1].extract_text() or ""
+        pdf_text = reader.pages[page["sourcePdfPage"] - 1].extract_text() or ""
         pdf_words = words(pdf_text)
         adt_words = words(html_text(source))
         shared = pdf_words & adt_words
@@ -71,7 +78,7 @@ def main() -> None:
 
     report = {
         "pdf_pages": len(reader.pages),
-        "audited_range": [41, 105],
+        "audited_range": [interior_pages[0]["page_number"], interior_pages[-1]["page_number"]] if interior_pages else [],
         "pages_audited": len(records),
         "missing_html_pages": [r["page"] for r in records if not r["sections"]],
         "pages_with_missing_images": [r["page"] for r in records if r["missing_images"]],

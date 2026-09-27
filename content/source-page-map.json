@@ -5,6 +5,8 @@
     "sourcePdfPages": [
       1
     ],
+    "sourcePdfFile": "KUANDIKA STD 1.pdf",
+    "sourcePdfPart": "front",
     "mergedSectionIds": [
       "pg001_sec001"
     ]
@@ -13,7 +15,7 @@
     "section_id": "pg002_sec001",
     "href": "pg002_sec001.html",
     "sourcePdfPages": [
-      2
+      1
     ],
     "mergedSectionIds": [
       "pg002_sec001"
@@ -23,7 +25,7 @@
     "section_id": "pg003_sec001",
     "href": "pg003_sec001.html",
     "sourcePdfPages": [
-      3
+      2
     ],
     "mergedSectionIds": [
       "pg003_sec001"
@@ -33,7 +35,7 @@
     "section_id": "pg004_sec001",
     "href": "pg004_sec001.html",
     "sourcePdfPages": [
-      4
+      3
     ],
     "mergedSectionIds": [
       "pg004_sec001"
@@ -43,7 +45,7 @@
     "section_id": "pg005_sec001",
     "href": "pg005_sec001.html",
     "sourcePdfPages": [
-      5
+      4
     ],
     "mergedSectionIds": [
       "pg005_sec001"
@@ -53,7 +55,7 @@
     "section_id": "pg006_sec001",
     "href": "pg006_sec001.html",
     "sourcePdfPages": [
-      6
+      5
     ],
     "mergedSectionIds": [
       "pg006_sec001"
@@ -63,7 +65,7 @@
     "section_id": "pg007_sec001",
     "href": "pg007_sec001.html",
     "sourcePdfPages": [
-      7
+      6
     ],
     "mergedSectionIds": [
       "pg007_sec001"
@@ -73,7 +75,7 @@
     "section_id": "pg008_sec001",
     "href": "pg008_sec001.html",
     "sourcePdfPages": [
-      8
+      7
     ],
     "mergedSectionIds": [
       "pg008_sec001"
@@ -83,7 +85,7 @@
     "section_id": "pg009_sec001",
     "href": "pg009_sec001.html",
     "sourcePdfPages": [
-      9
+      8
     ],
     "mergedSectionIds": [
       "pg009_sec001"
@@ -93,7 +95,7 @@
     "section_id": "pg010_sec001",
     "href": "pg010_sec001.html",
     "sourcePdfPages": [
-      10
+      9
     ],
     "mergedSectionIds": [
       "pg010_sec001"
@@ -103,7 +105,7 @@
     "section_id": "pg011_sec001",
     "href": "pg011_sec001.html",
     "sourcePdfPages": [
-      11
+      10
     ],
     "mergedSectionIds": [
       "pg011_sec001"
@@ -113,7 +115,7 @@
     "section_id": "pg012_sec001",
     "href": "pg012_sec001.html",
     "sourcePdfPages": [
-      12
+      11
     ],
     "mergedSectionIds": [
       "pg012_sec001"
@@ -123,7 +125,7 @@
     "section_id": "pg013_sec001",
     "href": "pg013_sec001.html",
     "sourcePdfPages": [
-      13
+      12
     ],
     "mergedSectionIds": [
       "pg013_sec001"
@@ -133,7 +135,7 @@
     "section_id": "pg014_sec001",
     "href": "pg014_sec001.html",
     "sourcePdfPages": [
-      14
+      13
     ],
     "mergedSectionIds": [
       "pg014_sec001"
@@ -143,7 +145,7 @@
     "section_id": "pg015_sec001",
     "href": "pg015_sec001.html",
     "sourcePdfPages": [
-      15
+      14
     ],
     "mergedSectionIds": [
       "pg015_sec001"
@@ -153,7 +155,7 @@
     "section_id": "pg016_sec001",
     "href": "pg016_sec001.html",
     "sourcePdfPages": [
-      16
+      15
     ],
     "mergedSectionIds": [
       "pg016_sec001"
@@ -163,7 +165,7 @@
     "section_id": "pg017_sec001",
     "href": "pg017_sec001.html",
     "sourcePdfPages": [
-      17
+      16
     ],
     "mergedSectionIds": [
       "pg017_sec001"
@@ -173,7 +175,7 @@
     "section_id": "pg018_sec001",
     "href": "pg018_sec001.html",
     "sourcePdfPages": [
-      18
+      17
     ],
     "mergedSectionIds": [
       "pg018_sec001"
@@ -183,7 +185,7 @@
     "section_id": "pg019_sec001",
     "href": "pg019_sec001.html",
     "sourcePdfPages": [
-      19
+      18
     ],
     "mergedSectionIds": [
       "pg019_sec001"
@@ -193,7 +195,7 @@
     "section_id": "pg020_sec001",
     "href": "pg020_sec001.html",
     "sourcePdfPages": [
-      20
+      19
     ],
     "mergedSectionIds": [
       "pg020_sec001"
@@ -203,7 +205,7 @@
     "section_id": "pg021_sec001",
     "href": "pg021_sec001.html",
     "sourcePdfPages": [
-      21
+      20
     ],
     "mergedSectionIds": [
       "pg021_sec001"
@@ -213,7 +215,7 @@
     "section_id": "pg022_sec001",
     "href": "pg022_sec001.html",
     "sourcePdfPages": [
-      22
+      21
     ],
     "mergedSectionIds": [
       "pg022_sec001"
@@ -223,7 +225,7 @@
     "section_id": "pg023_sec001",
     "href": "pg023_sec001.html",
     "sourcePdfPages": [
-      23
+      22
     ],
     "mergedSectionIds": [
       "pg023_sec001"
@@ -233,7 +235,7 @@
     "section_id": "pg024_sec001",
     "href": "pg024_sec001.html",
     "sourcePdfPages": [
-      24
+      23
     ],
     "mergedSectionIds": [
       "pg024_sec001"
@@ -243,7 +245,7 @@
     "section_id": "pg025_sec001",
     "href": "pg025_sec001.html",
     "sourcePdfPages": [
-      25
+      24
     ],
     "mergedSectionIds": [
       "pg025_sec001"
@@ -253,7 +255,7 @@
     "section_id": "pg026_sec001",
     "href": "pg026_sec001.html",
     "sourcePdfPages": [
-      26
+      25
     ],
     "mergedSectionIds": [
       "pg026_sec001"
@@ -263,7 +265,7 @@
     "section_id": "pg027_sec001",
     "href": "pg027_sec001.html",
     "sourcePdfPages": [
-      27
+      26
     ],
     "mergedSectionIds": [
       "pg027_sec001"
@@ -273,7 +275,7 @@
     "section_id": "pg028_sec001",
     "href": "pg028_sec001.html",
     "sourcePdfPages": [
-      28
+      27
     ],
     "mergedSectionIds": [
       "pg028_sec001"
@@ -283,7 +285,7 @@
     "section_id": "pg029_sec001",
     "href": "pg029_sec001.html",
     "sourcePdfPages": [
-      29
+      28
     ],
     "mergedSectionIds": [
       "pg029_sec001"
@@ -293,7 +295,7 @@
     "section_id": "pg030_sec001",
     "href": "pg030_sec001.html",
     "sourcePdfPages": [
-      30
+      29
     ],
     "mergedSectionIds": [
       "pg030_sec001"
@@ -303,7 +305,7 @@
     "section_id": "pg031_sec001",
     "href": "pg031_sec001.html",
     "sourcePdfPages": [
-      31
+      30
     ],
     "mergedSectionIds": [
       "pg031_sec001"
@@ -313,7 +315,7 @@
     "section_id": "pg032_sec001",
     "href": "pg032_sec001.html",
     "sourcePdfPages": [
-      32
+      31
     ],
     "mergedSectionIds": [
       "pg032_sec001"
@@ -323,7 +325,7 @@
     "section_id": "pg033_sec001",
     "href": "pg033_sec001.html",
     "sourcePdfPages": [
-      33
+      32
     ],
     "mergedSectionIds": [
       "pg033_sec001"
@@ -333,7 +335,7 @@
     "section_id": "pg034_sec001",
     "href": "pg034_sec001.html",
     "sourcePdfPages": [
-      34
+      33
     ],
     "mergedSectionIds": [
       "pg034_sec001"
@@ -343,7 +345,7 @@
     "section_id": "pg035_sec001",
     "href": "pg035_sec001.html",
     "sourcePdfPages": [
-      35
+      34
     ],
     "mergedSectionIds": [
       "pg035_sec001"
@@ -353,7 +355,7 @@
     "section_id": "pg036_sec001",
     "href": "pg036_sec001.html",
     "sourcePdfPages": [
-      36
+      35
     ],
     "mergedSectionIds": [
       "pg036_sec001"
@@ -363,7 +365,7 @@
     "section_id": "pg037_sec001",
     "href": "pg037_sec001.html",
     "sourcePdfPages": [
-      37
+      36
     ],
     "mergedSectionIds": [
       "pg037_sec001"
@@ -373,7 +375,7 @@
     "section_id": "pg038_sec001",
     "href": "pg038_sec001.html",
     "sourcePdfPages": [
-      38
+      37
     ],
     "mergedSectionIds": [
       "pg038_sec001"
@@ -383,7 +385,7 @@
     "section_id": "pg039_sec001",
     "href": "pg039_sec001.html",
     "sourcePdfPages": [
-      39
+      38
     ],
     "mergedSectionIds": [
       "pg039_sec001"
@@ -393,7 +395,7 @@
     "section_id": "pg040_sec001",
     "href": "pg040_sec001.html",
     "sourcePdfPages": [
-      40
+      39
     ],
     "mergedSectionIds": [
       "pg040_sec001"
@@ -403,28 +405,28 @@
     "section_id": "pg041_sec001",
     "href": "pg041_sec001.html",
     "sourcePdfPages": [
-      41
+      40
     ],
     "mergedSectionIds": [
-      "pg041_sec001",
-      "pg041_sec002"
+      "pg041_sec001"
     ]
   },
   {
     "section_id": "pg042_sec001",
     "href": "pg042_sec001.html",
     "sourcePdfPages": [
-      42
+      41
     ],
     "mergedSectionIds": [
-      "pg042_sec001"
+      "pg042_sec001",
+      "pg042_sec002"
     ]
   },
   {
     "section_id": "pg043_sec001",
     "href": "pg043_sec001.html",
     "sourcePdfPages": [
-      43
+      42
     ],
     "mergedSectionIds": [
       "pg043_sec001"
@@ -434,28 +436,28 @@
     "section_id": "pg044_sec001",
     "href": "pg044_sec001.html",
     "sourcePdfPages": [
-      44
+      43
     ],
     "mergedSectionIds": [
-      "pg044_sec001",
-      "pg044_sec002"
+      "pg044_sec001"
     ]
   },
   {
     "section_id": "pg045_sec001",
     "href": "pg045_sec001.html",
     "sourcePdfPages": [
-      45
+      44
     ],
     "mergedSectionIds": [
-      "pg045_sec001"
+      "pg045_sec001",
+      "pg045_sec002"
     ]
   },
   {
     "section_id": "pg046_sec001",
     "href": "pg046_sec001.html",
     "sourcePdfPages": [
-      46
+      45
     ],
     "mergedSectionIds": [
       "pg046_sec001"
@@ -465,7 +467,7 @@
     "section_id": "pg047_sec001",
     "href": "pg047_sec001.html",
     "sourcePdfPages": [
-      47
+      46
     ],
     "mergedSectionIds": [
       "pg047_sec001"
@@ -475,7 +477,7 @@
     "section_id": "pg048_sec001",
     "href": "pg048_sec001.html",
     "sourcePdfPages": [
-      48
+      47
     ],
     "mergedSectionIds": [
       "pg048_sec001"
@@ -485,7 +487,7 @@
     "section_id": "pg049_sec001",
     "href": "pg049_sec001.html",
     "sourcePdfPages": [
-      49
+      48
     ],
     "mergedSectionIds": [
       "pg049_sec001"
@@ -495,7 +497,7 @@
     "section_id": "pg050_sec001",
     "href": "pg050_sec001.html",
     "sourcePdfPages": [
-      50
+      49
     ],
     "mergedSectionIds": [
       "pg050_sec001"
@@ -505,7 +507,7 @@
     "section_id": "pg051_sec001",
     "href": "pg051_sec001.html",
     "sourcePdfPages": [
-      51
+      50
     ],
     "mergedSectionIds": [
       "pg051_sec001"
@@ -515,7 +517,7 @@
     "section_id": "pg052_sec001",
     "href": "pg052_sec001.html",
     "sourcePdfPages": [
-      52
+      51
     ],
     "mergedSectionIds": [
       "pg052_sec001"
@@ -525,7 +527,7 @@
     "section_id": "pg053_sec001",
     "href": "pg053_sec001.html",
     "sourcePdfPages": [
-      53
+      52
     ],
     "mergedSectionIds": [
       "pg053_sec001"
@@ -535,7 +537,7 @@
     "section_id": "pg054_sec001",
     "href": "pg054_sec001.html",
     "sourcePdfPages": [
-      54
+      53
     ],
     "mergedSectionIds": [
       "pg054_sec001"
@@ -545,7 +547,7 @@
     "section_id": "pg055_sec001",
     "href": "pg055_sec001.html",
     "sourcePdfPages": [
-      55
+      54
     ],
     "mergedSectionIds": [
       "pg055_sec001"
@@ -555,7 +557,7 @@
     "section_id": "pg056_sec001",
     "href": "pg056_sec001.html",
     "sourcePdfPages": [
-      56
+      55
     ],
     "mergedSectionIds": [
       "pg056_sec001"
@@ -565,7 +567,7 @@
     "section_id": "pg057_sec001",
     "href": "pg057_sec001.html",
     "sourcePdfPages": [
-      57
+      56
     ],
     "mergedSectionIds": [
       "pg057_sec001"
@@ -575,7 +577,7 @@
     "section_id": "pg058_sec001",
     "href": "pg058_sec001.html",
     "sourcePdfPages": [
-      58
+      57
     ],
     "mergedSectionIds": [
       "pg058_sec001"
@@ -585,7 +587,7 @@
     "section_id": "pg059_sec001",
     "href": "pg059_sec001.html",
     "sourcePdfPages": [
-      59
+      58
     ],
     "mergedSectionIds": [
       "pg059_sec001"
@@ -595,7 +597,7 @@
     "section_id": "pg060_sec001",
     "href": "pg060_sec001.html",
     "sourcePdfPages": [
-      60
+      59
     ],
     "mergedSectionIds": [
       "pg060_sec001"
@@ -605,7 +607,7 @@
     "section_id": "pg061_sec001",
     "href": "pg061_sec001.html",
     "sourcePdfPages": [
-      61
+      60
     ],
     "mergedSectionIds": [
       "pg061_sec001"
@@ -615,7 +617,7 @@
     "section_id": "pg062_sec001",
     "href": "pg062_sec001.html",
     "sourcePdfPages": [
-      62
+      61
     ],
     "mergedSectionIds": [
       "pg062_sec001"
@@ -625,7 +627,7 @@
     "section_id": "pg063_sec001",
     "href": "pg063_sec001.html",
     "sourcePdfPages": [
-      63
+      62
     ],
     "mergedSectionIds": [
       "pg063_sec001"
@@ -635,7 +637,7 @@
     "section_id": "pg064_sec001",
     "href": "pg064_sec001.html",
     "sourcePdfPages": [
-      64
+      63
     ],
     "mergedSectionIds": [
       "pg064_sec001"
@@ -645,7 +647,7 @@
     "section_id": "pg065_sec001",
     "href": "pg065_sec001.html",
     "sourcePdfPages": [
-      65
+      64
     ],
     "mergedSectionIds": [
       "pg065_sec001"
@@ -655,7 +657,7 @@
     "section_id": "pg066_sec001",
     "href": "pg066_sec001.html",
     "sourcePdfPages": [
-      66
+      65
     ],
     "mergedSectionIds": [
       "pg066_sec001"
@@ -665,7 +667,7 @@
     "section_id": "pg067_sec001",
     "href": "pg067_sec001.html",
     "sourcePdfPages": [
-      67
+      66
     ],
     "mergedSectionIds": [
       "pg067_sec001"
@@ -675,7 +677,7 @@
     "section_id": "pg068_sec001",
     "href": "pg068_sec001.html",
     "sourcePdfPages": [
-      68
+      67
     ],
     "mergedSectionIds": [
       "pg068_sec001"
@@ -685,7 +687,7 @@
     "section_id": "pg069_sec001",
     "href": "pg069_sec001.html",
     "sourcePdfPages": [
-      69
+      68
     ],
     "mergedSectionIds": [
       "pg069_sec001"
@@ -695,7 +697,7 @@
     "section_id": "pg070_sec001",
     "href": "pg070_sec001.html",
     "sourcePdfPages": [
-      70
+      69
     ],
     "mergedSectionIds": [
       "pg070_sec001"
@@ -705,7 +707,7 @@
     "section_id": "pg071_sec001",
     "href": "pg071_sec001.html",
     "sourcePdfPages": [
-      71
+      70
     ],
     "mergedSectionIds": [
       "pg071_sec001"
@@ -715,7 +717,7 @@
     "section_id": "pg072_sec001",
     "href": "pg072_sec001.html",
     "sourcePdfPages": [
-      72
+      71
     ],
     "mergedSectionIds": [
       "pg072_sec001"
@@ -725,7 +727,7 @@
     "section_id": "pg073_sec001",
     "href": "pg073_sec001.html",
     "sourcePdfPages": [
-      73
+      72
     ],
     "mergedSectionIds": [
       "pg073_sec001"
@@ -735,7 +737,7 @@
     "section_id": "pg074_sec001",
     "href": "pg074_sec001.html",
     "sourcePdfPages": [
-      74
+      73
     ],
     "mergedSectionIds": [
       "pg074_sec001"
@@ -745,7 +747,7 @@
     "section_id": "pg075_sec001",
     "href": "pg075_sec001.html",
     "sourcePdfPages": [
-      75
+      74
     ],
     "mergedSectionIds": [
       "pg075_sec001"
@@ -755,7 +757,7 @@
     "section_id": "pg076_sec001",
     "href": "pg076_sec001.html",
     "sourcePdfPages": [
-      76
+      75
     ],
     "mergedSectionIds": [
       "pg076_sec001"
@@ -765,7 +767,7 @@
     "section_id": "pg077_sec001",
     "href": "pg077_sec001.html",
     "sourcePdfPages": [
-      77
+      76
     ],
     "mergedSectionIds": [
       "pg077_sec001"
@@ -775,28 +777,28 @@
     "section_id": "pg078_sec001",
     "href": "pg078_sec001.html",
     "sourcePdfPages": [
-      78
+      77
     ],
     "mergedSectionIds": [
-      "pg078_sec001",
-      "pg078_sec002"
+      "pg078_sec001"
     ]
   },
   {
     "section_id": "pg079_sec001",
     "href": "pg079_sec001.html",
     "sourcePdfPages": [
-      79
+      78
     ],
     "mergedSectionIds": [
-      "pg079_sec001"
+      "pg079_sec001",
+      "pg079_sec002"
     ]
   },
   {
     "section_id": "pg080_sec001",
     "href": "pg080_sec001.html",
     "sourcePdfPages": [
-      80
+      79
     ],
     "mergedSectionIds": [
       "pg080_sec001"
@@ -806,135 +808,134 @@
     "section_id": "pg081_sec001",
     "href": "pg081_sec001.html",
     "sourcePdfPages": [
-      81
+      80
     ],
     "mergedSectionIds": [
-      "pg081_sec001",
-      "pg081_sec002",
-      "pg081_sec003"
+      "pg081_sec001"
     ]
   },
   {
     "section_id": "pg082_sec001",
     "href": "pg082_sec001.html",
     "sourcePdfPages": [
-      82
+      81
     ],
     "mergedSectionIds": [
       "pg082_sec001",
-      "pg082_sec002"
+      "pg082_sec002",
+      "pg082_sec003"
     ]
   },
   {
     "section_id": "pg083_sec001",
     "href": "pg083_sec001.html",
     "sourcePdfPages": [
-      83
+      82
     ],
     "mergedSectionIds": [
-      "pg083_sec001"
+      "pg083_sec001",
+      "pg083_sec002"
     ]
   },
   {
     "section_id": "pg084_sec001",
     "href": "pg084_sec001.html",
     "sourcePdfPages": [
-      84
+      83
     ],
     "mergedSectionIds": [
-      "pg084_sec001",
-      "pg084_sec002"
+      "pg084_sec001"
     ]
   },
   {
     "section_id": "pg085_sec001",
     "href": "pg085_sec001.html",
     "sourcePdfPages": [
-      85
+      84
     ],
     "mergedSectionIds": [
-      "pg085_sec001"
+      "pg085_sec001",
+      "pg085_sec002"
     ]
   },
   {
     "section_id": "pg086_sec001",
     "href": "pg086_sec001.html",
     "sourcePdfPages": [
-      86
+      85
     ],
     "mergedSectionIds": [
-      "pg086_sec001",
-      "pg086_sec002"
+      "pg086_sec001"
     ]
   },
   {
     "section_id": "pg087_sec001",
     "href": "pg087_sec001.html",
     "sourcePdfPages": [
-      87
+      86
     ],
     "mergedSectionIds": [
-      "pg087_sec001"
+      "pg087_sec001",
+      "pg087_sec002"
     ]
   },
   {
     "section_id": "pg088_sec001",
     "href": "pg088_sec001.html",
     "sourcePdfPages": [
-      88
+      87
     ],
     "mergedSectionIds": [
-      "pg088_sec001",
-      "pg088_sec002"
+      "pg088_sec001"
     ]
   },
   {
     "section_id": "pg089_sec001",
     "href": "pg089_sec001.html",
     "sourcePdfPages": [
-      89
+      88
     ],
     "mergedSectionIds": [
-      "pg089_sec001"
+      "pg089_sec001",
+      "pg089_sec002"
     ]
   },
   {
     "section_id": "pg090_sec001",
     "href": "pg090_sec001.html",
     "sourcePdfPages": [
-      90
+      89
     ],
     "mergedSectionIds": [
-      "pg090_sec001",
-      "pg090_sec002"
+      "pg090_sec001"
     ]
   },
   {
     "section_id": "pg091_sec001",
     "href": "pg091_sec001.html",
     "sourcePdfPages": [
-      91
+      90
     ],
     "mergedSectionIds": [
-      "pg091_sec001"
+      "pg091_sec001",
+      "pg091_sec002"
     ]
   },
   {
     "section_id": "pg092_sec001",
     "href": "pg092_sec001.html",
     "sourcePdfPages": [
-      92
+      91
     ],
     "mergedSectionIds": [
-      "pg092_sec001",
-      "pg092_sec002"
+      "pg092_sec001"
     ]
   },
   {
     "section_id": "pg093_sec001",
     "href": "pg093_sec001.html",
     "sourcePdfPages": [
-      93
+      92
     ],
     "mergedSectionIds": [
       "pg093_sec001",
@@ -945,7 +946,7 @@
     "section_id": "pg094_sec001",
     "href": "pg094_sec001.html",
     "sourcePdfPages": [
-      94
+      93
     ],
     "mergedSectionIds": [
       "pg094_sec001",
@@ -956,17 +957,18 @@
     "section_id": "pg095_sec001",
     "href": "pg095_sec001.html",
     "sourcePdfPages": [
-      95
+      94
     ],
     "mergedSectionIds": [
-      "pg095_sec001"
+      "pg095_sec001",
+      "pg095_sec002"
     ]
   },
   {
     "section_id": "pg096_sec001",
     "href": "pg096_sec001.html",
     "sourcePdfPages": [
-      96
+      95
     ],
     "mergedSectionIds": [
       "pg096_sec001"
@@ -976,51 +978,50 @@
     "section_id": "pg097_sec001",
     "href": "pg097_sec001.html",
     "sourcePdfPages": [
-      97
+      96
     ],
     "mergedSectionIds": [
-      "pg097_sec001",
-      "pg097_sec002"
+      "pg097_sec001"
     ]
   },
   {
     "section_id": "pg098_sec001",
     "href": "pg098_sec001.html",
     "sourcePdfPages": [
-      98
+      97
     ],
     "mergedSectionIds": [
-      "pg098_sec001"
+      "pg098_sec001",
+      "pg098_sec002"
     ]
   },
   {
     "section_id": "pg099_sec001",
     "href": "pg099_sec001.html",
     "sourcePdfPages": [
-      99
+      98
     ],
     "mergedSectionIds": [
-      "pg099_sec001",
-      "pg099_sec002",
-      "pg099_sec003"
+      "pg099_sec001"
     ]
   },
   {
     "section_id": "pg100_sec001",
     "href": "pg100_sec001.html",
     "sourcePdfPages": [
-      100
+      99
     ],
     "mergedSectionIds": [
       "pg100_sec001",
-      "pg100_sec002"
+      "pg100_sec002",
+      "pg100_sec003"
     ]
   },
   {
     "section_id": "pg101_sec001",
     "href": "pg101_sec001.html",
     "sourcePdfPages": [
-      101
+      100
     ],
     "mergedSectionIds": [
       "pg101_sec001",
@@ -1031,17 +1032,18 @@
     "section_id": "pg102_sec001",
     "href": "pg102_sec001.html",
     "sourcePdfPages": [
-      102
+      101
     ],
     "mergedSectionIds": [
-      "pg102_sec001"
+      "pg102_sec001",
+      "pg102_sec002"
     ]
   },
   {
     "section_id": "pg103_sec001",
     "href": "pg103_sec001.html",
     "sourcePdfPages": [
-      103
+      102
     ],
     "mergedSectionIds": [
       "pg103_sec001"
@@ -1051,22 +1053,44 @@
     "section_id": "pg104_sec001",
     "href": "pg104_sec001.html",
     "sourcePdfPages": [
-      104
+      103
     ],
     "mergedSectionIds": [
-      "pg104_sec001",
-      "pg104_sec002",
-      "pg104_sec003"
+      "pg104_sec001"
     ]
   },
   {
     "section_id": "pg105_sec001",
     "href": "pg105_sec001.html",
     "sourcePdfPages": [
+      104
+    ],
+    "mergedSectionIds": [
+      "pg105_sec001",
+      "pg105_sec002",
+      "pg105_sec003"
+    ]
+  },
+  {
+    "section_id": "pg106_sec001",
+    "href": "pg106_sec001.html",
+    "sourcePdfPages": [
       105
     ],
     "mergedSectionIds": [
-      "pg105_sec001"
+      "pg106_sec001"
+    ]
+  },
+  {
+    "section_id": "pg107_sec001",
+    "href": "pg107_sec001.html",
+    "sourcePdfPages": [
+      1
+    ],
+    "sourcePdfFile": "KUANDIKA STD 1.pdf",
+    "sourcePdfPart": "back",
+    "mergedSectionIds": [
+      "pg107_sec001"
     ]
   }
 ]

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+*.zip
+/tmp/
+/tmp_*
+/preview-index.html
+Thumbs.db
+.DS_Store

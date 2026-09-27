@@ -1,0 +1,42 @@
+/* The shared runtime owns the one-row mobile dock and its accessibility
+   sheet. Book CSS only reserves scroll space beneath the fixed controls. */
+@media (max-width: 767.98px) {
+  main {
+    padding-bottom: calc(var(--dock-height, 4rem) + 1rem + env(safe-area-inset-bottom));
+  }
+
+  body:has(#nav-container [class~="bottom-18"]) main {
+    padding-bottom: calc(var(--dock-height, 4rem) + 7rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* Keep every read-aloud control reachable on narrow phones. The shared
+   runtime's speed selector otherwise makes this bar wider than the screen. */
+@media (max-width: 399.98px) {
+  #interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"] {
+    display: grid;
+    grid-template-columns: repeat(4, 2.75rem);
+    max-width: 100%;
+  }
+
+  #interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"] > button {
+    min-width: 0;
+    height: 2.75rem;
+  }
+
+  #interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"] > button:nth-child(5) {
+    grid-column: span 3;
+  }
+
+  #interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"] > button:last-child {
+    width: 2.75rem;
+  }
+
+  #interface-container > div:has(> [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"]) {
+    border-radius: 1rem;
+  }
+
+  body:has(#interface-container [role="group"][aria-label="Vidhibiti vya kusoma kwa sauti"]) main {
+    padding-bottom: calc(var(--dock-height, 4rem) + 8rem + env(safe-area-inset-bottom));
+  }
+}
