@@ -1,9 +1,0 @@
-{
-  "file": "content/i18n/sw-TZ/audio/pg004_consonant_pronunciation_guide.mp3",
-  "voice": "sw-TZ-RehemaNeural",
-  "rate": "-15%",
-  "text": "Mwongozo wa kutamka konsonanti kwa Kiswahili. bee. chee. dee. fee. gee. haa. jee. kaa. lee. mee. nee. pee. ree. see. tee. vee. wee. yee. zee.",
-  "duration_seconds": 34.128,
-  "bytes": 204768,
-  "reason": "Replaced pre-existing zero-byte pronunciation guide during final release validation"
-}
