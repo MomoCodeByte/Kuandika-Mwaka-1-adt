@@ -1,29 +1,110 @@
-/* Keep the native sign-language player reachable and touch-draggable. */
+/*
+ * Keep the native sign-language player in a dedicated layout region.
+ * The runtime renders it as a fixed 320px overlay inside #nav-container;
+ * sign-language-video.js marks the body so this stylesheet can reserve space
+ * beside the page on desktop and above it on narrower viewports.
+ */
+:root {
+  --sign-language-player-width: 20rem;
+  --sign-language-dock-gap: 1rem;
+}
+
+body[data-sign-language-dock="side"] {
+  display: grid !important;
+  grid-template-areas: "learning-content signer";
+  grid-template-columns: minmax(0, 1fr) var(--sign-language-player-width);
+  column-gap: var(--sign-language-dock-gap);
+  align-items: stretch !important;
+  justify-content: stretch !important;
+}
+
+body[data-sign-language-dock="side"] > main,
+body[data-sign-language-dock="stacked"] > main {
+  grid-area: learning-content;
+  width: 100%;
+  min-width: 0;
+  align-self: center;
+}
+
+body[data-sign-language-dock="side"] > #interface-container,
+body[data-sign-language-dock="stacked"] > #interface-container {
+  position: fixed !important;
+  inset: 0 auto auto 0 !important;
+  width: 0;
+  height: 0;
+  min-width: 0;
+}
+
+body[data-sign-language-dock="side"] > #nav-container {
+  grid-area: signer;
+  width: var(--sign-language-player-width);
+  min-width: 0;
+}
+
 [data-sign-language-player] {
   display: block !important;
   visibility: visible !important;
   opacity: 1 !important;
   z-index: 59 !important;
+  width: min(var(--sign-language-player-width), calc(100vw - 2rem)) !important;
   max-width: calc(100vw - 2rem) !important;
 }
+
+body[data-sign-language-dock="side"] [data-sign-language-player] {
+  position: sticky !important;
+  inset: auto !important;
+  top: var(--sign-language-dock-gap) !important;
+  margin: var(--sign-language-dock-gap) auto 6rem;
+  max-height: calc(100dvh - 7rem) !important;
+}
+
 [data-sign-language-player] video {
   display: block !important;
   width: 100% !important;
   visibility: visible !important;
   opacity: 1 !important;
 }
+
 [data-sign-language-drag-handle] {
+  cursor: default !important;
   touch-action: none !important;
   -webkit-user-select: none !important;
   user-select: none !important;
 }
-@media (max-width: 767.98px) {
+
+@media (max-width: 1023.98px) {
+  body[data-sign-language-dock="stacked"] {
+    display: grid !important;
+    grid-template-areas:
+      "signer"
+      "learning-content";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    row-gap: 0.75rem;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+  }
+
+  body[data-sign-language-dock="stacked"] > #nav-container {
+    grid-area: signer;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+  }
+
   [data-sign-language-player] {
+    position: relative !important;
+    inset: auto !important;
+    margin: 0.5rem auto 0;
+    width: min(var(--sign-language-player-width), calc(100vw - 1rem)) !important;
     max-width: calc(100vw - 1rem) !important;
     max-height: calc(100dvh - 4.5rem - env(safe-area-inset-bottom)) !important;
   }
+
   [data-sign-language-player] video {
     max-height: calc(100dvh - 7.25rem - env(safe-area-inset-bottom)) !important;
   }
+
   [data-sign-language-drag-handle] { min-height: 44px !important; }
 }
