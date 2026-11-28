@@ -2,68 +2,100 @@
   "use strict";
 
   var VIDEO_SELECTOR = 'video[src*="/video/"]';
-  var DESKTOP_QUERY = "(min-width: 1024px)";
   var enhancedHandles = new WeakSet();
   var scheduled = false;
-  var currentPlayer = null;
 
-  function layoutMode() {
-    return window.matchMedia(DESKTOP_QUERY).matches ? "side" : "stacked";
+  function viewportSize() {
+    var viewport = window.visualViewport;
+    return {
+      left: viewport ? viewport.offsetLeft : 0,
+      top: viewport ? viewport.offsetTop : 0,
+      width: viewport ? viewport.width : window.innerWidth,
+      height: viewport ? viewport.height : window.innerHeight
+    };
   }
 
-  function blockDrag(event) {
-    event.preventDefault();
-    event.stopPropagation();
+  function clamp(value, minimum, maximum) {
+    return Math.max(minimum, Math.min(value, maximum));
   }
 
-  function clearDock() {
-    document.body.removeAttribute("data-sign-language-dock");
-    currentPlayer = null;
+  function movePlayer(player, x, y) {
+    var size = viewportSize();
+    var width = player.offsetWidth;
+    var height = player.offsetHeight;
+    var nextX = clamp(x, size.left, Math.max(size.left, size.left + size.width - width));
+    var nextY = clamp(y, size.top, Math.max(size.top, size.top + size.height - height));
+    player.style.left = nextX + "px";
+    player.style.top = nextY + "px";
+    player.style.right = "auto";
+    player.style.bottom = "auto";
+  }
+
+  function keepPlayerOnScreen(player) {
+    window.requestAnimationFrame(function () {
+      if (!player.isConnected) return;
+      var rect = player.getBoundingClientRect();
+      var size = viewportSize();
+      var fullyVisible = rect.left >= size.left && rect.top >= size.top &&
+        rect.right <= size.left + size.width && rect.bottom <= size.top + size.height;
+      if (!fullyVisible) movePlayer(player, rect.left, rect.top);
+    });
   }
 
   function enhanceHandle(handle, player) {
     if (enhancedHandles.has(handle) || !player || !player.querySelector("video")) return;
     enhancedHandles.add(handle);
     handle.setAttribute("data-sign-language-drag-handle", "");
-    handle.setAttribute("aria-disabled", "true");
-    handle.setAttribute("aria-label", "Sign language video docked outside the learning content");
-    handle.setAttribute("tabindex", "-1");
     player.setAttribute("data-sign-language-player", "");
-    ["pointerdown", "pointermove", "pointerup", "pointercancel"].forEach(function (type) {
-      handle.addEventListener(type, blockDrag, true);
-    });
-  }
+    var drag = null;
 
-  function dockPlayer(player) {
-    currentPlayer = player;
-    player.setAttribute("data-sign-language-player", "");
-    var mode = layoutMode();
-    player.setAttribute("data-sign-language-layout", mode);
-    document.body.setAttribute("data-sign-language-dock", mode);
+    function start(clientX, clientY) {
+      var rect = player.getBoundingClientRect();
+      drag = { x: clientX - rect.left, y: clientY - rect.top };
+      player.setAttribute("data-sign-language-dragging", "");
+    }
+    function move(clientX, clientY) {
+      if (drag) movePlayer(player, clientX - drag.x, clientY - drag.y);
+    }
+    function finish() {
+      drag = null;
+      player.removeAttribute("data-sign-language-dragging");
+    }
 
-    var handle = Array.prototype.find.call(player.children, function (child) {
-      return child.getAttribute && child.getAttribute("role") === "button";
+    handle.addEventListener("pointerdown", function (event) {
+      if (event.pointerType === "mouse" && event.button !== 0) return;
+      start(event.clientX, event.clientY);
+      if (handle.setPointerCapture) handle.setPointerCapture(event.pointerId);
+      event.preventDefault();
     });
-    if (handle) enhanceHandle(handle, player);
+    handle.addEventListener("pointermove", function (event) {
+      if (!drag) return;
+      move(event.clientX, event.clientY);
+      event.preventDefault();
+    });
+    handle.addEventListener("pointerup", function (event) {
+      if (!drag) return;
+      move(event.clientX, event.clientY);
+      finish();
+      event.preventDefault();
+    });
+    handle.addEventListener("pointercancel", finish);
+    var video = player.querySelector("video");
+    if (video) video.addEventListener("loadedmetadata", function () { keepPlayerOnScreen(player); });
+    keepPlayerOnScreen(player);
   }
 
   function install() {
     scheduled = false;
-    var foundPlayer = false;
-    Array.prototype.some.call(document.querySelectorAll(VIDEO_SELECTOR), function (video) {
-      var candidate = video.parentElement;
-      if (!candidate) return false;
-      var isRuntimePlayer = candidate.hasAttribute("data-sign-language-player") ||
-        window.getComputedStyle(candidate).position === "fixed";
-      if (!isRuntimePlayer) return false;
-      foundPlayer = true;
-      dockPlayer(candidate);
-      return true;
+    Array.prototype.forEach.call(document.querySelectorAll(VIDEO_SELECTOR), function (video) {
+      var player = video.parentElement;
+      if (!player || window.getComputedStyle(player).position !== "fixed") return;
+      var handle = Array.prototype.find.call(player.children, function (child) {
+        return child.getAttribute && child.getAttribute("role") === "button";
+      });
+      if (handle) enhanceHandle(handle, player);
     });
-
-    if (!foundPlayer && (!currentPlayer || !currentPlayer.isConnected)) clearDock();
   }
-
   function scheduleInstall() {
     if (scheduled) return;
     scheduled = true;
